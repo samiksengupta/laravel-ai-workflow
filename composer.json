@@ -1,0 +1,23 @@
+{
+    "name": "samiksengupta/laravel-ai-workflow",
+    "description": "Structured AI workflows for Laravel built on Laravel AI SDK.",
+    "type": "library",
+    "require": {
+        "php": "^8.2",
+        "illuminate/support": "^12.0",
+        "laravel/ai": "^0.1.0"
+    },
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Samiksengupta\\LaravelAiWorkflow\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Samik Sengupta",
+            "email": "samiksengupta@hotmail.com"
+        }
+    ],
+    "minimum-stability": "stable"
+}
