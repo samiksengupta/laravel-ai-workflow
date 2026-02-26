@@ -10,7 +10,19 @@
     "license": "MIT",
     "autoload": {
         "psr-4": {
-            "Samiksengupta\\LaravelAiWorkflow\\": "src/"
+            "Samik\\AIWorkflow\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Samik\\AIWorkflow\\AIWorkflowServiceProvider"
+            ]
         }
     },
     "authors": [
@@ -19,5 +31,17 @@
             "email": "samiksengupta@hotmail.com"
         }
     ],
-    "minimum-stability": "stable"
+    "minimum-stability": "stable",
+    "require-dev": {
+        "orchestra/testbench": "^10.9",
+        "pestphp/pest": "^4.4"
+    },
+    "config": {
+        "allow-plugins": {
+            "pestphp/pest-plugin": true
+        }
+    },
+    "scripts": {
+        "test": "pest"
+    }
 }
